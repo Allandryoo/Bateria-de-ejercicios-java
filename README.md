@@ -43,7 +43,7 @@ Clase principal que controla el flujo del juego.
    - Marca esa posición en el tablero
 4. Cuando se detecta un ganador, llama a `Ganador()` y termina la partida
 
-## 🔤 Palíndromo
+## Palíndromo
 
 ### `Main.java` — Palíndromo
 
@@ -64,7 +64,7 @@ Entrada:  "casa"
 Salida:   "No es palindromo"
 ```
 
-## 📁 Lectura y Escritura de Ficheros
+## Lectura y Escritura de Ficheros
 
 ### `Main.java` — Ficheros
 
@@ -78,7 +78,7 @@ Programa que demuestra el uso básico de lectura y escritura de archivos de text
 
 ---
 
-## 📚 Diccionario por Letra Inicial
+## Diccionario por Letra Inicial
 
 ### `Main.java` — Diccionario
 
